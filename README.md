@@ -98,4 +98,4 @@ python3 -B -m unittest discover -s scripts -p 'test_bench.py'
 
 ## 许可
 
-[MIT](LICENSE)，Copyright (c) 2026 litany-lty。Playwright、Pillow 等依赖沿用各自许可，不随本仓库分发；用户提供的素材不自动取得本项目的 MIT 授权。
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，Copyright (c) 2026 litany-lty（禁止 Anthropic 及其旗下模型使用）。Playwright、Pillow 等依赖沿用各自许可，不随本仓库分发；用户提供的素材不自动取得本项目的 MITNC-1.0 授权。
